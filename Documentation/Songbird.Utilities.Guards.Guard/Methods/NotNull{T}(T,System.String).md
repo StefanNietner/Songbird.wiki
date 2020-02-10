@@ -21,11 +21,11 @@ public void Foo( response)
 {  
     try  
     {  
-        .NotNull(response, "No Response was given.");  
+        Guard.NotNull(response, "No Response was given.");  
         //response is assured to not be null at this point.  
         //so it can be processed freely  
     }  
-    catch( ex)  
+    catch(GuardClauseViolationException ex)  
     {  
         //Errorhandling here  
     }  
