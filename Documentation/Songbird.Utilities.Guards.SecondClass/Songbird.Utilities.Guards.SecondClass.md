@@ -7,4 +7,4 @@ MyProperty|
 ## Methods
 |Name|Summary|
 |-|-|
-[TestMethod](Methods/TestMethod)|
+[TestMethod](TestMethod)|

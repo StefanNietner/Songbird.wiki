@@ -1,4 +1,5 @@
 # NotNull\<T>(T,System.String)
+Contained in [Songbird.Utilities.Guards.Guard](Songbird.Utilities.Guards.Guard)
 Checks the given value against NULL and throws an T:Songbird.Utilities.Guards.Exceptions.GuardClauseViolationException if true.
 ## Type parameters
 |Name|Summary|
