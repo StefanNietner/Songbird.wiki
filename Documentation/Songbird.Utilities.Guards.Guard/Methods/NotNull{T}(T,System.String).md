@@ -1,6 +1,7 @@
 # NotNull\<T>(T,System.String)
 Contained in [Songbird.Utilities.Guards.Guard](Songbird.Utilities.Guards.Guard)
-Checks the given value against NULL and throws an T:Songbird.Utilities.Guards.Exceptions.GuardClauseViolationException if true.
+
+Checks the given value against NULL and throws an `T:Songbird.Utilities.Guards.Exceptions.GuardClauseViolationException` if true.
 ## Type parameters
 |Name|Summary|
 |-|-|
@@ -12,7 +13,7 @@ Checks the given value against NULL and throws an T:Songbird.Utilities.Guards.Ex
 |message|The custom error message.|
 ## Exceptions
 Songbird.Utilities.Guards.Exceptions.GuardClauseViolationException  
-Occurs when the given value is NULL
+Occurs when the given `value` is NULL
 
 ## Example
 ```c#  

@@ -1,5 +1,6 @@
 # NotNullOrEmpty(System.String)
 Contained in [Songbird.Utilities.Guards.Guard](Songbird.Utilities.Guards.Guard)
+
 Checks the given string to not be NULL or an empty string
 ## Parameters
 |Name|Summary|
@@ -7,7 +8,7 @@ Checks the given string to not be NULL or an empty string
 |value|The string to be checked|
 ## Exceptions
 Songbird.Utilities.Guards.Exceptions.GuardClauseViolationException  
-value was NULL or empty.
+`value` was NULL or empty.
 
 ## Example
 ```c#  
