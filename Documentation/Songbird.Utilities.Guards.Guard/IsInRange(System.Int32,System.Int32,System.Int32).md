@@ -1,4 +1,4 @@
-# IsInRange(System.Int32,System.Int32,System.Int32)
+# IsInRange(System.Int32, System.Int32, System.Int32)
 Contained in [Songbird.Utilities.Guards.Guard](Songbird.Utilities.Guards.Guard)
 
 Checks the given value to be between the given constraints.

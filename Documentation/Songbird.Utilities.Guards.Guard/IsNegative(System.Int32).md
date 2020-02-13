@@ -1,27 +1,27 @@
-# NotNullOrWhitespace(System.String,System.String)
+# IsNegative(System.Int32)
 Contained in [Songbird.Utilities.Guards.Guard](Songbird.Utilities.Guards.Guard)
 
-Checks the given string to not be NULL or a whitespace string
+Checks the given `value` to be negative, throwing an Exception if it is not.
 ## Parameters
 |Name|Summary|
 |-|-|
-|value|The string to be checked|
-|message|The custom error message.|
+|value|The value to be checked.|
 ## Exceptions
 Songbird.Utilities.Guards.Exceptions.GuardClauseViolationException  
-`value` was NULL or whitespace.
+`value` is positive. 0 is considered positive.
 
 ## Example
 ```c#  
 //param coming from outside source  
 public static void Main(string[] args)  
 {  
-    Console.Write("Enter your name: ");  
+    Console.Write("Enter a negative integer: ");  
     try  
     {  
         string entry = Console.ReadLine();  
-        Guard.NotNullOrWhitespace(entry, "Please provide a value next time.");  
-        //from this point on it is assured that entry has a value;  
+        Guard.IsInteger(value, out int value);  
+        Guard.IsNegative(value);  
+        //from this point on it is assured that age is initialized with a valid value  
     }  
     catch(GuardClauseViolationException ex)  
     {  

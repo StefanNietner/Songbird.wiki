@@ -1,4 +1,4 @@
-# IsInteger(System.Object,System.String,System.Int32@)
+# IsInteger(System.Object, System.String, System.Int32@)
 Contained in [Songbird.Utilities.Guards.Guard](Songbird.Utilities.Guards.Guard)
 
 Checks the given value to be convertible to int.

@@ -1,4 +1,4 @@
-# IsPositive(System.Int32,System.String)
+# IsPositive(System.Int32, System.String)
 Contained in [Songbird.Utilities.Guards.Guard](Songbird.Utilities.Guards.Guard)
 
 Checks the given `value` to be positive, throwing an Exception if it is not.
