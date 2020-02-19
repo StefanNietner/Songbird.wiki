@@ -20,3 +20,15 @@ value of type `TResult` returned by `onSuccess` and `onFailure`.
 Songbird.Utilities.Guards.Exceptions.GuardClauseViolationException  
 `check`, `onSuccess` or `onFailure` is null
 
+## Example
+```c#  
+//param coming from outside source  
+public bool Validate(ComplexObject input)  
+{  
+    var isValid = Guard.CustomGuard(input, c=>c.IsValidState(), () => true, () => false);   
+    if(isValid)  
+    {  
+        //from this point on it is assured that input is in a valid state  
+    }  
+}  
+```
